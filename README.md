@@ -57,7 +57,7 @@ Use this command in your MCP client configuration:
 ```json
 {
   "command": "python",
-  "args": ["d:/projects/PyAutoGuI/server.py"]
+  "args": ["server.py full path"]
 }
 ```
 
